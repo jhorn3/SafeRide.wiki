@@ -7,8 +7,7 @@
 
 ## Developer Log ##
 * Nicole - NicoleHsieh_DevLog.docx
-* Jenny - 
-* Julie - 
+
 
 ## PHP Files ##
 * connectionData.php - Connection file for database
