@@ -15,9 +15,9 @@
 * view.php - Display schedule for Dispatcher to view.
 * insert_rider.php - Insert query for Rider form (form.html)
 * insert_dispatcher.php - Insert query for Dispatcher form (addNewRider.html)
-* delete_entry.php - Delete query for view.php page "Cancel Request" button.
-* delete_all.php - Delete query for view.php page "Clear All" button (at bottom of of page).
-* update.php - Update query for view.php page "Modify/Edit" button  (However, button doesn't work).
+* delete_entry.php - Delete query for for Dispatcher Schedule (view.php) page "Cancel Request" button.
+* delete_all.php - Delete query for Dispatcher Schedule (view.php) page "Clear All" button (at bottom of of page).
+* update.php - Update query for Dispatcher Schedule (view.php) page "Modify/Edit" button  (However, Jenny is still modifying thing).
 
 
 ## HTML Files: ##
