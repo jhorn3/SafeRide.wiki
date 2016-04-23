@@ -131,13 +131,32 @@ The current system in place for placing requests and dispatching vans at SafeRid
 
 #### 5. Responsibilities
 
-5.1) Nicole: Dispatcher Schedule, Database 
+5.1) Nicole: 
 
-5.2) Jenny: Ride Request Form, Documentation
+- Dispatcher Schedule 
 
-5.3) Julie: Connection, location validation
+- Database handling
+
+- User-Interface Mobile compatibility
+
+- Changes to Rider Request Form
 
 
+5.2) Jenny: 
+
+- Initial Ride Request Form
+
+- Help on Dispatcher page view
+
+- Documentation
+
+5.3) Julie: 
+
+- Connection
+
+- location validation
+
+- location suggestions/autocomplete
 
 #### 6. Operational Scenarios
 
