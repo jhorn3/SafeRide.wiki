@@ -7,6 +7,7 @@
 
 ## Developer Log ##
 * Nicole - NicoleHsieh_DevLog.docx
+* Jenny - see Jenny Dev Logs page
 
 
 ## PHP Files ##
